@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syed Sohaib Musharaf - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="neon-text">SSM</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#publications" class="nav-link">Publications</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="particles-bg" id="particles"></div>
+        <div class="hero-content">
+            <h1 class="hero-name neon-text-large">Syed Sohaib Musharaf</h1>
+            <p class="hero-title">Computer Science Graduate & Software Developer</p>
+            <p class="hero-subtitle">Passionate about AI, Machine Learning, and Full-Stack Development</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn-neon">Get In Touch</a>
+                <button class="btn-neon-outline" id="downloadResume">Download Resume</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3 class="about-subtitle">Profile Summary</h3>
+                    <p>A highly motivated and detail-oriented Computer Science Engineering graduate seeking an entry-level position to utilize my programming skills and knowledge in developing innovative solutions. Passionate about learning new technologies and applying them to solve real-world problems.</p>
+
+                    <h3 class="about-subtitle">Education</h3>
+                    <div class="education-item">
+                        <h4>Bachelor of Engineering in Computer Science</h4>
+                        <p class="institution">ISL Engineering College, Hyderabad</p>
+                        <p class="period">2020 – 2024 | GPA: 7.7</p>
+                    </div>
+                    <div class="education-item">
+                        <h4>Intermediate (Mathematics, Physics & Chemistry)</h4>
+                        <p class="institution">Success Junior College, Hyderabad</p>
+                        <p class="period">2018 – 2020 | GPA: 8.0</p>
+                    </div>
+                    <div class="education-item">
+                        <h4>10th (State Board of Secondary Education)</h4>
+                        <p class="institution">New Modern High School, Hyderabad</p>
+                        <p class="period">2005 – 2018 | GPA: 7.5</p>
+                    </div>
+
+                    <h3 class="about-subtitle">Future Goals</h3>
+                    <p>To build a successful career in software development, contributing to innovative projects and gaining expertise in emerging technologies. I aim to leverage my skills in programming and problem-solving to develop efficient and impactful software solutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">Java</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Web Technologies</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">Streamlit</span>
+                        <span class="skill-tag">LaTeX/Overleaf</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Database Management</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">MongoDB</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Applications</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Microsoft Excel</span>
+                        <span class="skill-tag">Word</span>
+                        <span class="skill-tag">PowerPoint</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">English (IELTS 7 Bands)</span>
+                        <span class="skill-tag">Hindi</span>
+                        <span class="skill-tag">Urdu</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title">Internships & Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Artificial Intelligence and Large Language Model (AI & LLM)</h3>
+                        <h4>National Small Industries Corporation (NSIC)</h4>
+                        <p class="period">July 2025 – Aug 2025</p>
+                        <p>Worked with data sets for text classification, summarization, and chat bot development. Developed prompt engineering strategies to optimize model outputs for various NLP tasks. Collaborated with research and engineering teams to deploy models using Hugging Face Transformers and PyTorch.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Google AI-ML Virtual Internship</h3>
+                        <h4>All India Council For Technical Education (AICTE)</h4>
+                        <p class="period">Jan 2024 – March 2024</p>
+                        <p>Gained hands-on exposure to foundational concepts in Artificial Intelligence and Machine Learning. Completed guided projects involving supervised learning, model evaluation, and responsible AI practices. Explored key tools and platforms like TensorFlow and Google Cloud AI.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Fortinet Network Security Associate Virtual Internship</h3>
+                        <h4>All India Council For Technical Education (AICTE)</h4>
+                        <p class="period">Sept 2023 – Dec 2023</p>
+                        <p>Understood fundamental cyber security principles including firewalls, VPNs, and network attack prevention. Gained knowledge of Fortinet's FortiGate security solutions and network protection strategies. Completed virtual labs covering threat detection and incident response.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>AWS Data Analytics Virtual Internship</h3>
+                        <h4>All India Council For Technical Education (AICTE)</h4>
+                        <p class="period">May 2023 – June 2023</p>
+                        <p>Learned about data analytics services including Amazon Redshift, AWS Glue, and Amazon Quick Sight. Built scalable data pipelines and practiced querying large datasets using AWS tools. Applied analytics workflows to derive business insights from structured and unstructured data.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>AWS AI-ML Virtual Internship</h3>
+                        <h4>All India Council For Technical Education (AICTE)</h4>
+                        <p class="period">Dec 2022 – Feb 2023</p>
+                        <p>Explored AWS AI/ML services such as SageMaker, Recognition, and Lex. Developed and deployed ML models for real-world scenarios, including classification and image recognition. Understood ML Ops principles and the integration of AI into cloud-based applications.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Celonis Process Mining Virtual Internship</h3>
+                        <h4>All India Council For Technical Education (AICTE)</h4>
+                        <p class="period">July 2022 – Sept 2022</p>
+                        <p>Introduced to the fundamentals of process mining and execution management systems (EMS). Worked on analyzing event logs to identify inefficiencies and optimize business workflows. Explored how Celonis' platform enables automation and data-driven decision-making.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>A Comprehensive Multiple Disease Forecasting Using Machine Learning Algorithms and Streamlit Interface</h3>
+                    <p class="project-type">Major Project</p>
+                    <p>Developed a robust web-based application to predict multiple diseases using advanced machine learning algorithms and an intuitive Streamlit interface. The project focused on early detection and proactive healthcare management by leveraging patient data from Electronic Health Records (EHRs). Successfully predicted multiple diseases with high accuracy, supporting early detection and timely intervention.</p>
+                    <div class="project-tools">
+                        <span class="tool-tag">Python</span>
+                        <span class="tool-tag">Jupyter Notebook</span>
+                        <span class="tool-tag">Google Colab</span>
+                        <span class="tool-tag">Scikit-learn</span>
+                        <span class="tool-tag">Pandas</span>
+                        <span class="tool-tag">NumPy</span>
+                        <span class="tool-tag">Streamlit</span>
+                        <span class="tool-tag">MongoDB</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Heart Disease Prediction Using Machine Learning</h3>
+                    <p class="project-type">Mini Project</p>
+                    <p>Developed a machine learning-based system to predict the likelihood of heart disease based on patient health data such as age, cholesterol, blood pressure, chest pain type, and more. Implemented and compared multiple ML algorithms including Logistic Regression, Decision Tree, Random Forest, and K-Nearest Neighbors.</p>
+                    <div class="project-tools">
+                        <span class="tool-tag">Python</span>
+                        <span class="tool-tag">Jupyter Notebook</span>
+                        <span class="tool-tag">Google Colab</span>
+                        <span class="tool-tag">Scikit-learn</span>
+                        <span class="tool-tag">Pandas</span>
+                        <span class="tool-tag">NumPy</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Publications Section -->
+    <section id="publications" class="section">
+        <div class="container">
+            <h2 class="section-title">Publications</h2>
+            <div class="publication-card">
+                <h3>A Comprehensive Multiple Disease Forecasting Using Machine Learning Algorithms and Streamlit Interface</h3>
+                <p class="authors">Adnan Khalid Baleshram, <strong>Syed Sohaib Musharaf</strong>, Mohammed Ahmed</p>
+                <p class="journal">International Journal of All Research Education and Scientific Methods (IJARESM)</p>
+                <p class="date">May 2024</p>
+                <a href="https://www.ijaresm.com/uploaded_files/document_file/Adnan_Khalid_BaleshramFb6m.pdf" target="_blank" rel="noopener noreferrer" class="btn-neon">View Publication</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>Email</h3>
+                        <p><a href="mailto:sohaibsyed756@gmail.com">sohaibsyed756@gmail.com</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Phone</h3>
+                        <p><a href="tel:+916302508796">+91 6302508796</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Location</h3>
+                        <p>Moin Bagh, Hyderabad</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>LinkedIn</h3>
+                        <p><a href="https://www.linkedin.com/in/syed-sohaib-905859205?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BlpjM7DF2RlupewZDLP0onA%3D%3D" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>GitHub</h3>
+                        <p><a href="https://github.com/Sohaib19" target="_blank" rel="noopener noreferrer">GitHub Profile</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Website</h3>
+                        <p><a href="https://mywebsite.com" target="_blank" rel="noopener noreferrer">mywebsite.com</a></p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-neon">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
